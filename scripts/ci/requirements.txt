@@ -1,2 +1,2 @@
 pygithub==1.55
-gitpython==3.1.52
+gitpython==3.2.1
